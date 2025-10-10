@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Posts" %>
+
+<h1>Posts</h1>
+
+<%= render "posts" %>
+<%= turbo_stream_from "posts" %>
+
+<%= link_to "New post", new_post_path %>
